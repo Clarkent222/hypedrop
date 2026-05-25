@@ -3,25 +3,122 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HYPE DROP</title>
+    <title>XEVO STUDIO | Premium Shop</title>
     <style>
-        body { background-color: #0d0d0d; color: white; font-family: sans-serif; text-align: center; padding: 50px; }
-        h1 { color: #ff0055; font-size: 3rem; }
-        .produto { background: #141414; padding: 20px; border-radius: 10px; max-width: 300px; margin: 20px auto; border: 1px solid #222; }
-        .botao { display: block; background: white; color: black; padding: 10px; text-decoration: none; border-radius: 5px; font-weight: bold; margin-top: 15px; }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+        body { background-color: #0a0a0a; color: #ffffff; -webkit-font-smoothing: antialiased; }
+        
+        /* Barra de Aviso Profissional */
+        .announcement-bar { background: #ff0055; color: #fff; text-align: center; padding: 8px; font-size: 0.75rem; font-weight: bold; letter-spacing: 2px; text-transform: uppercase; }
+        
+        /* Navegação/Topo */
+        nav { background: #000000; padding: 20px; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #111; max-width: 100%; }
+        .logo { font-size: 1.6rem; font-weight: 900; letter-spacing: 4px; text-transform: uppercase; color: #fff; }
+        .nav-links { display: flex; gap: 20px; list-style: none; }
+        .nav-links a { color: #888; text-decoration: none; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px; transition: 0.3s; }
+        .nav-links a:hover { color: #fff; }
+
+        /* Banner de Apresentação */
+        .hero { text-align: center; padding: 60px 20px; background: linear-gradient(to bottom, #000000, #0a0a0a); }
+        .hero h1 { font-size: 2.8rem; font-weight: 900; letter-spacing: -1px; margin-bottom: 10px; }
+        .hero p { color: #666; font-size: 1rem; max-width: 600px; margin: 0 auto; }
+        
+        /* Grid de Produtos Premium */
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px 80px 20px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 35px; }
+        
+        /* Cartão do Produto Estilo Catálogo */
+        .card { background: #111111; border: 1px solid #1c1c1c; border-radius: 0px; overflow: hidden; display: flex; flex-direction: column; justify-content: space-between; transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1); }
+        .card:hover { border-color: #fff; transform: translateY(-5px); }
+        
+        /* Contentor da Imagem com efeito Zoom */
+        .img-container { width: 100%; height: 380px; overflow: hidden; background: #1a1a1a; position: relative; }
+        .card-img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1); }
+        .card:hover .card-img { transform: scale(1.06); }
+        
+        /* Detalhes do Produto */
+        .card-info { padding: 22px; text-align: left; }
+        .brand { font-size: 0.7rem; text-transform: uppercase; color: #ff0055; font-weight: 800; letter-spacing: 2px; margin-bottom: 6px; display: block; }
+        .title { font-size: 1.15rem; margin-bottom: 8px; font-weight: 600; color: #f5f5f5; line-height: 1.4; }
+        .stock-status { font-size: 0.75rem; color: #00ff66; display: flex; align-items: center; gap: 5px; margin-bottom: 15px; }
+        .stock-status::before { content: ''; display: inline-block; width: 6px; height: 6px; background: #00ff66; border-radius: 50%; }
+        .price { font-size: 1.35rem; font-weight: 900; color: #fff; border-top: 1px solid #1c1c1c; padding-top: 15px; margin-bottom: 15px; }
+        
+        /* Botão de Compra Estilo Luxo */
+        .btn { display: block; background: #ffffff; color: #000000; text-align: center; text-decoration: none; padding: 14px; font-weight: bold; text-transform: uppercase; font-size: 0.8rem; letter-spacing: 2px; transition: 0.3s ease; }
+        .btn:hover { background: #ff0055; color: #ffffff; }
+        
+        footer { text-align: center; padding: 40px; color: #333; font-size: 0.8rem; border-top: 1px solid #111; }
     </style>
 </head>
 <body>
 
-    <h1>HYPE DROP</h1>
-    <p>Moda Streetwear & Luxo para Jovens</p>
+    <div class="announcement-bar">Portes Grátis • Encomendas Exclusivas para Portugal</div>
 
-    <!-- PRODUTO 1 -->
-    <div class="produto">
-        <h2>Casaco Nike Vintage</h2>
-        <p>Preço: 75,00 €</p>
-        <a href="https://wa.me/351900000000" target="_blank" class="botao">Comprar no WhatsApp</a>
+    <nav>
+        <div class="logo">XEVO STUDIO</div>
+        <ul class="nav-links">
+            <li><a href="#">Coleções</a></li>
+            <li><a href="#">Marcas</a></li>
+        </ul>
+    </nav>
+
+    <div class="hero">
+        <h1>XEVO // DROP 01</h1>
+        <p>Os artigos de luxo mais procurados. Catálogo privado com suporte e encomendas via WhatsApp.</p>
     </div>
+
+    <div class="container">
+        <div class="grid">
+            
+            <!-- PRODUTO 1: NIKE -->
+            <div class="card">
+                <div class="img-container">
+                    <img class="card-img" src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600" alt="Nike">
+                </div>
+                <div class="card-info">
+                    <span class="brand">Nike</span>
+                    <h3 class="title">Casaco NikeTech</h3>
+                    <div class="stock-status">Disponível para envio</div>
+                    <p class="price">75,00 €</p>
+                    <a href="https://wa.me/351914396169?text=Boas!%20Quero%20encomendar%20o%20CNikeTech%20Nike%20na%20Xevo" target="_blank" class="btn">Solicitar Tamanho</a>
+                </div>
+            </div>
+
+            <!-- PRODUTO 2: PRADA -->
+            <div class="card">
+                <div class="img-container">
+                    <img class="card-img" src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=600" alt="Prada">
+                </div>
+                <div class="card-info">
+                    <span class="brand">Prada</span>
+                    <h3 class="title">Boné Nylon Triangle Logo Black</h3>
+                    <div class="stock-status">Últimas unidades</div>
+                    <p class="price">190,00 €</p>
+                    <a href="https://wa.me/351914396169?text=Boas!%20Tenho%20interesse%20no%20Bone%20Prada%20da%20Xevo" target="_blank" class="btn">Solicitar Tamanho</a>
+                </div>
+            </div>
+
+            <!-- PRODUTO 3: LOUIS VUITTON -->
+            <div class="card">
+                <div class="img-container">
+                    <img class="card-img" src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=600" alt="Louis Vuitton">
+                </div>
+                <div class="card-info">
+                    <span class="brand">Louis Vuitton</span>
+                    <h3 class="title">T-Shirt Graphic Monogram Street</h3>
+                    <div class="stock-status">Disponível para envio</div>
+                    <p class="price">120,00 €</p>
+                    <a href="https://wa.me/351914396169?text=Boas!%20Quero%20a%20t-shirt%20Louis%20Vuitton%20da%20Xevo" target="_blank" class="btn">Solicitar Tamanho</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 XEVO STUDIO. Catálogo Privado.</p>
+    </footer>
 
 </body>
 </html>
